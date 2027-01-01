@@ -1,0 +1,21 @@
+{
+  "_note": "Remote settings for the watch. Only the keys listed in README.md are accepted; a file with an unknown key or an out-of-range value is rejected as a whole and the last valid version stays in use.",
+  "bg": {
+    "staleMin": 15,
+    "missingMin": 30,
+    "bgColors": [
+      { "upTo": 3.7, "bg": "#f00", "fg": "#fff" },
+      { "upTo": 4.2, "bg": "#ff0", "fg": "#000" },
+      { "upTo": 10.0, "bg": "#00f", "fg": "#fff" },
+      { "upTo": 13.0, "bg": "#ff0", "fg": "#000" },
+      { "bg": "#f0f", "fg": "#fff" }
+    ]
+  },
+  "alarms": {
+    "low": { "upTo": 4.2, "buzzCount": 3, "snoozeMin": 15, "text": "Dal sis cukr?" },
+    "urgent": { "upTo": 3.7, "snoozeMin": 15, "text": "Dal sis cukr?" },
+    "predikce_hypo_low": true,
+    "fall": { "buzzCount": 3, "snoozeMin": 15, "text": "Brzo budes dole, cukr?" },
+    "nodata": { "afterMin": 15, "snoozeMin": 60, "text": "Nemam data", "textBle": "Kde mas mobil?" }
+  }
+}
