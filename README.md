@@ -25,6 +25,8 @@ Thresholds are in mmol/L and compared with the value rounded to 0.1, as shown on
 | `alarms.low.buzzCount` | 1–10 |
 | `alarms.low.onMs`, `alarms.low.offMs` | 100–2000 |
 | `alarms.low.snoozeMin` | 5–120 |
+| `alarms.low.remindS`, `alarms.fall.remindS` | 60–900 – repeat the buzz until acknowledged |
+| `alarms.low.unackMin`, `alarms.fall.unackMin`, `alarms.urgent.unackMin` | 2–30 – report "not acknowledged" once after this time |
 | `alarms.urgent.upTo` | 2.8–4 (inclusive) |
 | `alarms.urgent.onMs` | 300–2000 |
 | `alarms.urgent.offMs` | 300–5000 |

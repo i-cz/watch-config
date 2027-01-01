@@ -4,7 +4,7 @@
     "staleMin": 15,
     "missingMin": 30,
     "bgColors": [
-      { "upTo": 3.7, "bg": "#f00", "fg": "#fff" },
+      { "upTo": 3.5, "bg": "#f00", "fg": "#fff" },
       { "upTo": 4.2, "bg": "#ff0", "fg": "#000" },
       { "upTo": 10.0, "bg": "#00f", "fg": "#fff" },
       { "upTo": 13.0, "bg": "#ff0", "fg": "#000" },
@@ -12,10 +12,10 @@
     ]
   },
   "alarms": {
-    "low": { "upTo": 4.2, "buzzCount": 3, "snoozeMin": 15, "text": "Dal sis cukr?" },
-    "urgent": { "upTo": 3.7, "snoozeMin": 15, "text": "Dal sis cukr?" },
+    "low": { "upTo": 4.2, "buzzCount": 3, "snoozeMin": 15, "remindS": 180, "unackMin": 5, "text": "Dal sis cukr?" },
+    "urgent": { "upTo": 3.5, "snoozeMin": 15, "unackMin": 5, "text": "Dal sis cukr?" },
     "predikce_hypo_low": true,
-    "fall": { "buzzCount": 3, "snoozeMin": 15, "text": "Brzo budes dole, cukr?" },
+    "fall": { "buzzCount": 3, "snoozeMin": 15, "remindS": 180, "unackMin": 7, "text": "Brzo budes dole, cukr?" },
     "nodata": { "afterMin": 15, "snoozeMin": 60, "text": "Nemam data", "textBle": "Kde mas mobil?" }
   }
 }
