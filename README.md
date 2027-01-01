@@ -51,3 +51,4 @@ Thresholds are in mmol/L and compared with the value rounded to 0.1, as shown on
 | `alarms.*.icon` | built-in icon name or an image file on the watch (`a-z0-9`, max 12) |
 | `light.doubleTap` | true / false |
 | `light.onS` | 2–15 |
+| `wear.minMove` | 0–400 – heartbeat reports "worn" only with at least this movement in the last 10 minutes (0 = off) |
